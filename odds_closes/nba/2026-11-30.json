@@ -1,0 +1,499 @@
+{
+ "401910061": {
+  "away": "Washington Wizards",
+  "away_id": "27",
+  "commence": "2026-12-01T00:10:00Z",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "quoted_at": "2026-12-01T00:07:49.774438+00:00",
+  "quotes": {
+   "betmgm": {
+    "spreads": {
+     "away": [
+      3.5,
+      -110
+     ],
+     "home": [
+      -3.5,
+      -110
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 130,
+     "home": -154
+    },
+    "spreads": {
+     "away": [
+      3.5,
+      -113
+     ],
+     "home": [
+      -3.5,
+      -107
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": 130,
+     "home": -154
+    },
+    "spreads": {
+     "away": [
+      3.5,
+      -112
+     ],
+     "home": [
+      -3.5,
+      -108
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 137,
+     "home": -149
+    },
+    "spreads": {
+     "away": [
+      3.5,
+      -104
+     ],
+     "home": [
+      -3.5,
+      -106
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-01T00:00:00+00:00"
+ },
+ "401910062": {
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "commence": "2026-12-01T00:10:00Z",
+  "home": "Detroit Pistons",
+  "home_id": "8",
+  "quoted_at": "2026-12-01T00:07:49.774438+00:00",
+  "quotes": {
+   "betmgm": {
+    "spreads": {
+     "away": [
+      4.5,
+      -110
+     ],
+     "home": [
+      -4.5,
+      -110
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 160,
+     "home": -191
+    },
+    "spreads": {
+     "away": [
+      4.5,
+      -107
+     ],
+     "home": [
+      -4.5,
+      -113
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": 158,
+     "home": -188
+    },
+    "spreads": {
+     "away": [
+      4.5,
+      -110
+     ],
+     "home": [
+      -4.5,
+      -110
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 167,
+     "home": -183
+    },
+    "spreads": {
+     "away": [
+      4.5,
+      -106
+     ],
+     "home": [
+      -4.5,
+      -104
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-01T00:00:00+00:00"
+ },
+ "401910063": {
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "commence": "2026-12-01T00:40:00Z",
+  "home": "Brooklyn Nets",
+  "home_id": "17",
+  "quoted_at": "2026-12-01T00:07:49.774438+00:00",
+  "quotes": {
+   "betmgm": {
+    "spreads": {
+     "away": [
+      -9.5,
+      -105
+     ],
+     "home": [
+      9.5,
+      -115
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -336,
+     "home": 270
+    },
+    "spreads": {
+     "away": [
+      -9.5,
+      -104
+     ],
+     "home": [
+      9.5,
+      -117
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -330,
+     "home": 265
+    },
+    "spreads": {
+     "away": [
+      -9.5,
+      -105
+     ],
+     "home": [
+      9.5,
+      -115
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -308,
+     "home": 272
+    },
+    "spreads": {
+     "away": [
+      -9.0,
+      -101
+     ],
+     "home": [
+      9.0,
+      -109
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-01T00:30:00+00:00"
+ },
+ "401910064": {
+  "away": "Los Angeles Lakers",
+  "away_id": "13",
+  "commence": "2026-12-01T00:40:00Z",
+  "home": "Houston Rockets",
+  "home_id": "10",
+  "quoted_at": "2026-12-01T00:07:49.774438+00:00",
+  "quotes": {
+   "betmgm": {
+    "spreads": {
+     "away": [
+      5.5,
+      -110
+     ],
+     "home": [
+      -5.5,
+      -110
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 171,
+     "home": -205
+    },
+    "spreads": {
+     "away": [
+      5.5,
+      -111
+     ],
+     "home": [
+      -5.5,
+      -109
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": 164,
+     "home": -196
+    },
+    "spreads": {
+     "away": [
+      5.5,
+      -110
+     ],
+     "home": [
+      -5.5,
+      -110
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 172,
+     "home": -188
+    },
+    "spreads": {
+     "away": [
+      5.5,
+      -105
+     ],
+     "home": [
+      -5.5,
+      -105
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-01T00:30:00+00:00"
+ },
+ "401910065": {
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "commence": "2026-12-01T01:10:00Z",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "quoted_at": "2026-12-01T00:07:49.774438+00:00",
+  "quotes": {
+   "betmgm": {
+    "spreads": {
+     "away": [
+      -2.5,
+      -110
+     ],
+     "home": [
+      2.5,
+      -110
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -135,
+     "home": 114
+    },
+    "spreads": {
+     "away": [
+      -2.5,
+      -108
+     ],
+     "home": [
+      2.5,
+      -112
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -148,
+     "home": 126
+    },
+    "spreads": {
+     "away": [
+      -2.5,
+      -114
+     ],
+     "home": [
+      2.5,
+      -106
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -142,
+     "home": 131
+    },
+    "spreads": {
+     "away": [
+      -2.5,
+      -111
+     ],
+     "home": [
+      2.5,
+      101
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-01T01:00:00+00:00"
+ },
+ "401910066": {
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "commence": "2026-12-01T01:10:00Z",
+  "home": "Milwaukee Bucks",
+  "home_id": "15",
+  "quoted_at": "2026-12-01T00:07:49.774438+00:00",
+  "quotes": {
+   "betmgm": {
+    "spreads": {
+     "away": [
+      -8.5,
+      -105
+     ],
+     "home": [
+      8.5,
+      -115
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -351,
+     "home": 281
+    },
+    "spreads": {
+     "away": [
+      -8.5,
+      -104
+     ],
+     "home": [
+      8.5,
+      -116
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -350,
+     "home": 280
+    },
+    "spreads": {
+     "away": [
+      -8.5,
+      -108
+     ],
+     "home": [
+      8.5,
+      -112
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -328,
+     "home": 279
+    },
+    "spreads": {
+     "away": [
+      -8.0,
+      -103
+     ],
+     "home": [
+      8.0,
+      -107
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-01T01:00:00+00:00"
+ },
+ "401910067": {
+  "away": "New Orleans Pelicans",
+  "away_id": "3",
+  "commence": "2026-12-01T03:10:00Z",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "quoted_at": "2026-12-01T00:07:49.774438+00:00",
+  "quotes": {
+   "betmgm": {
+    "spreads": {
+     "away": [
+      -2.5,
+      -105
+     ],
+     "home": [
+      2.5,
+      -115
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -125,
+     "home": 105
+    },
+    "spreads": {
+     "away": [
+      -1.5,
+      -114
+     ],
+     "home": [
+      1.5,
+      -106
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -124,
+     "home": 106
+    },
+    "spreads": {
+     "away": [
+      -1.5,
+      -115
+     ],
+     "home": [
+      1.5,
+      -105
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -118,
+     "home": 109
+    },
+    "spreads": {
+     "away": [
+      -2.0,
+      -101
+     ],
+     "home": [
+      2.0,
+      -110
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-01T03:00:00+00:00"
+ }
+}

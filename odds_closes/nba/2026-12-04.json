@@ -1,0 +1,67 @@
+{
+ "401909451": {
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "commence": "2026-12-05T02:40:00Z",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "quoted_at": "2026-12-05T02:06:27.885435+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": -350,
+     "home": 275
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -327,
+     "home": 263
+    },
+    "spreads": {
+     "away": [
+      -8.5,
+      -103
+     ],
+     "home": [
+      8.5,
+      -118
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -340,
+     "home": 275
+    },
+    "spreads": {
+     "away": [
+      -8.5,
+      -118
+     ],
+     "home": [
+      8.5,
+      -104
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -325,
+     "home": 286
+    },
+    "spreads": {
+     "away": [
+      -9.0,
+      -108
+     ],
+     "home": [
+      9.0,
+      -102
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-05T02:30:00+00:00"
+ }
+}

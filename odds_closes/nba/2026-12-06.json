@@ -1,0 +1,77 @@
+{
+ "401937102": {
+  "away": "Sacramento Kings",
+  "away_id": "23",
+  "commence": "2026-12-07T02:10:00Z",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "quoted_at": "2026-12-07T01:30:01.443934+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": 675,
+     "home": -1000
+    },
+    "spreads": {
+     "away": [
+      14.5,
+      -108
+     ],
+     "home": [
+      -14.5,
+      -112
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 599,
+     "home": -880
+    },
+    "spreads": {
+     "away": [
+      14.5,
+      -108
+     ],
+     "home": [
+      -14.5,
+      -112
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": 660,
+     "home": -1000
+    },
+    "spreads": {
+     "away": [
+      14.5,
+      -105
+     ],
+     "home": [
+      -14.5,
+      -115
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 667,
+     "home": -913
+    },
+    "spreads": {
+     "away": [
+      15.0,
+      -106
+     ],
+     "home": [
+      -15.0,
+      -104
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-07T02:00:00+00:00"
+ }
+}

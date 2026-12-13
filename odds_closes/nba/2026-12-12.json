@@ -1,0 +1,77 @@
+{
+ "401910097": {
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "commence": "2026-12-13T03:10:00Z",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "quoted_at": "2026-12-13T02:59:19.023306+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": 100,
+     "home": -118
+    },
+    "spreads": {
+     "away": [
+      1.5,
+      -110
+     ],
+     "home": [
+      -1.5,
+      -108
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 102,
+     "home": -121
+    },
+    "spreads": {
+     "away": [
+      1.5,
+      -112
+     ],
+     "home": [
+      -1.5,
+      -108
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -104,
+     "home": -112
+    },
+    "spreads": {
+     "away": [
+      1.5,
+      -112
+     ],
+     "home": [
+      -1.5,
+      -108
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 105,
+     "home": -114
+    },
+    "spreads": {
+     "away": [
+      1.5,
+      -106
+     ],
+     "home": [
+      -1.5,
+      -104
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-13T03:00:00+00:00"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "401910148": {
+  "away": "Los Angeles Lakers",
+  "away_id": "13",
+  "commence": "2026-12-20T02:10:00Z",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "quoted_at": "2026-12-20T01:58:13.565711+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": 200,
+     "home": -235
+    },
+    "spreads": {
+     "away": [
+      6.5,
+      -105
+     ],
+     "home": [
+      -6.5,
+      -112
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 205,
+     "home": -249
+    },
+    "spreads": {
+     "away": [
+      6.5,
+      -105
+     ],
+     "home": [
+      -6.5,
+      -115
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": 188,
+     "home": -225
+    },
+    "spreads": {
+     "away": [
+      6.5,
+      -110
+     ],
+     "home": [
+      -6.5,
+      -110
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 208,
+     "home": -230
+    },
+    "spreads": {
+     "away": [
+      7.0,
+      -114
+     ],
+     "home": [
+      -7.0,
+      103
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-20T02:00:00+00:00"
+ }
+}

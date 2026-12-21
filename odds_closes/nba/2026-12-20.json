@@ -680,69 +680,69 @@
   "commence": "2026-12-21T03:10:00Z",
   "home": "LA Clippers",
   "home_id": "12",
-  "quoted_at": "2026-12-20T23:38:53.499900+00:00",
+  "quoted_at": "2026-12-21T02:43:07.103364+00:00",
   "quotes": {
    "betmgm": {
     "h2h": {
-     "away": -185,
-     "home": 150
+     "away": -190,
+     "home": 160
     },
     "spreads": {
      "away": [
       -4.5,
-      -108
+      -118
      ],
      "home": [
       4.5,
-      -110
+      -102
      ]
     }
    },
    "draftkings": {
     "h2h": {
-     "away": -185,
-     "home": 155
+     "away": -190,
+     "home": 159
     },
     "spreads": {
      "away": [
       -4.5,
-      -110
+      -118
      ],
      "home": [
       4.5,
-      -110
+      -103
      ]
     }
    },
    "fanduel": {
     "h2h": {
-     "away": -178,
-     "home": 150
+     "away": -188,
+     "home": 158
     },
     "spreads": {
      "away": [
       -4.5,
-      -110
+      -115
      ],
      "home": [
       4.5,
-      -110
+      -105
      ]
     }
    },
    "pinnacle": {
     "h2h": {
-     "away": -181,
-     "home": 166
+     "away": -180,
+     "home": 165
     },
     "spreads": {
      "away": [
       -4.5,
-      -109
+      -112
      ],
      "home": [
       4.5,
-      -101
+      102
      ]
     }
    }

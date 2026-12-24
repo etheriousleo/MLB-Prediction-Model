@@ -1,0 +1,77 @@
+{
+ "401910186": {
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "commence": "2026-12-24T03:40:00Z",
+  "home": "LA Clippers",
+  "home_id": "12",
+  "quoted_at": "2026-12-24T03:23:37.397009+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": -220,
+     "home": 180
+    },
+    "spreads": {
+     "away": [
+      -5.5,
+      -112
+     ],
+     "home": [
+      5.5,
+      -105
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -217,
+     "home": 180
+    },
+    "spreads": {
+     "away": [
+      -5.5,
+      -115
+     ],
+     "home": [
+      5.5,
+      -105
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -215,
+     "home": 180
+    },
+    "spreads": {
+     "away": [
+      -5.5,
+      -110
+     ],
+     "home": [
+      5.5,
+      -110
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -202,
+     "home": 179
+    },
+    "spreads": {
+     "away": [
+      -5.5,
+      -107
+     ],
+     "home": [
+      5.5,
+      -103
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-24T03:30:00+00:00"
+ }
+}

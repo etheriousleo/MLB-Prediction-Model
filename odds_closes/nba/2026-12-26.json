@@ -1,0 +1,227 @@
+{
+ "401910192": {
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "commence": "2026-12-27T01:10:00Z",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "quoted_at": "2026-12-27T00:53:39.182875+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": -185,
+     "home": 155
+    },
+    "spreads": {
+     "away": [
+      -4.5,
+      -112
+     ],
+     "home": [
+      4.5,
+      -105
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -186,
+     "home": 155
+    },
+    "spreads": {
+     "away": [
+      -4.5,
+      -114
+     ],
+     "home": [
+      4.5,
+      -106
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -180,
+     "home": 152
+    },
+    "spreads": {
+     "away": [
+      -4.5,
+      -110
+     ],
+     "home": [
+      4.5,
+      -110
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -180,
+     "home": 165
+    },
+    "spreads": {
+     "away": [
+      -4.5,
+      -111
+     ],
+     "home": [
+      4.5,
+      101
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-27T01:00:00+00:00"
+ },
+ "401910193": {
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "commence": "2026-12-27T01:10:00Z",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "quoted_at": "2026-12-27T00:53:39.182875+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": 125,
+     "home": -145
+    },
+    "spreads": {
+     "away": [
+      2.5,
+      -105
+     ],
+     "home": [
+      -2.5,
+      -115
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 123,
+     "home": -146
+    },
+    "spreads": {
+     "away": [
+      2.5,
+      -107
+     ],
+     "home": [
+      -2.5,
+      -113
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": 118,
+     "home": -138
+    },
+    "spreads": {
+     "away": [
+      2.5,
+      -104
+     ],
+     "home": [
+      -2.5,
+      -118
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 130,
+     "home": -141
+    },
+    "spreads": {
+     "away": [
+      2.5,
+      100
+     ],
+     "home": [
+      -2.5,
+      -110
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-27T01:00:00+00:00"
+ },
+ "401910194": {
+  "away": "Memphis Grizzlies",
+  "away_id": "29",
+  "commence": "2026-12-27T03:40:00Z",
+  "home": "LA Clippers",
+  "home_id": "12",
+  "quoted_at": "2026-12-27T00:53:39.182875+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": -400,
+     "home": 310
+    },
+    "spreads": {
+     "away": [
+      -9.5,
+      -110
+     ],
+     "home": [
+      9.5,
+      -110
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -394,
+     "home": 311
+    },
+    "spreads": {
+     "away": [
+      -9.5,
+      -109
+     ],
+     "home": [
+      9.5,
+      -111
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -370,
+     "home": 295
+    },
+    "spreads": {
+     "away": [
+      -9.5,
+      -108
+     ],
+     "home": [
+      9.5,
+      -112
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -373,
+     "home": 324
+    },
+    "spreads": {
+     "away": [
+      -9.5,
+      -104
+     ],
+     "home": [
+      9.5,
+      -106
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-27T03:30:00+00:00"
+ }
+}

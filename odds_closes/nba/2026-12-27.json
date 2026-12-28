@@ -1,0 +1,152 @@
+{
+ "401910205": {
+  "away": "Philadelphia 76ers",
+  "away_id": "20",
+  "commence": "2026-12-28T02:10:00Z",
+  "home": "LA Clippers",
+  "home_id": "12",
+  "quoted_at": "2026-12-28T01:44:09.116486+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": -475,
+     "home": 375
+    },
+    "spreads": {
+     "away": [
+      -11.5,
+      -105
+     ],
+     "home": [
+      11.5,
+      -115
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -499,
+     "home": 381
+    },
+    "spreads": {
+     "away": [
+      -11.5,
+      -105
+     ],
+     "home": [
+      11.5,
+      -115
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -510,
+     "home": 390
+    },
+    "spreads": {
+     "away": [
+      -11.5,
+      -105
+     ],
+     "home": [
+      11.5,
+      -115
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -441,
+     "home": 377
+    },
+    "spreads": {
+     "away": [
+      -11.0,
+      -110
+     ],
+     "home": [
+      11.0,
+      100
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-28T02:00:00+00:00"
+ },
+ "401910206": {
+  "away": "Memphis Grizzlies",
+  "away_id": "29",
+  "commence": "2026-12-28T02:10:00Z",
+  "home": "Los Angeles Lakers",
+  "home_id": "13",
+  "quoted_at": "2026-12-28T01:44:09.116486+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": 105,
+     "home": -125
+    },
+    "spreads": {
+     "away": [
+      1.5,
+      -108
+     ],
+     "home": [
+      -1.5,
+      -110
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 105,
+     "home": -124
+    },
+    "spreads": {
+     "away": [
+      1.5,
+      -107
+     ],
+     "home": [
+      -1.5,
+      -113
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": 102,
+     "home": -120
+    },
+    "spreads": {
+     "away": [
+      2.5,
+      -118
+     ],
+     "home": [
+      -2.5,
+      -104
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 109,
+     "home": -118
+    },
+    "spreads": {
+     "away": [
+      1.5,
+      -102
+     ],
+     "home": [
+      -1.5,
+      -108
+     ]
+    }
+   }
+  },
+  "tip_espn": "2026-12-28T02:00:00+00:00"
+ }
+}

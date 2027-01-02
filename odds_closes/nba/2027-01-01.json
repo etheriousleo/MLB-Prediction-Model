@@ -1,0 +1,227 @@
+{
+ "401910238": {
+  "away": "Philadelphia 76ers",
+  "away_id": "20",
+  "commence": "2027-01-02T01:10:00Z",
+  "home": "Milwaukee Bucks",
+  "home_id": "15",
+  "quoted_at": "2027-01-02T00:47:12.218671+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": -500,
+     "home": 400
+    },
+    "spreads": {
+     "away": [
+      -11.5,
+      -108
+     ],
+     "home": [
+      11.5,
+      -110
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -532,
+     "home": 402
+    },
+    "spreads": {
+     "away": [
+      -11.5,
+      -114
+     ],
+     "home": [
+      11.5,
+      -106
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -560,
+     "home": 420
+    },
+    "spreads": {
+     "away": [
+      -11.5,
+      -112
+     ],
+     "home": [
+      11.5,
+      -108
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -500,
+     "home": 404
+    },
+    "spreads": {
+     "away": [
+      -11.5,
+      -105
+     ],
+     "home": [
+      11.5,
+      -107
+     ]
+    }
+   }
+  },
+  "tip_espn": "2027-01-02T01:00:00+00:00"
+ },
+ "401910239": {
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "commence": "2027-01-02T01:40:00Z",
+  "home": "Houston Rockets",
+  "home_id": "10",
+  "quoted_at": "2027-01-02T00:47:12.218671+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": 550,
+     "home": -700
+    },
+    "spreads": {
+     "away": [
+      13.5,
+      -110
+     ],
+     "home": [
+      -13.5,
+      -108
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": 530,
+     "home": -750
+    },
+    "spreads": {
+     "away": [
+      13.5,
+      -112
+     ],
+     "home": [
+      -13.5,
+      -108
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": 490,
+     "home": -670
+    },
+    "spreads": {
+     "away": [
+      13.5,
+      -114
+     ],
+     "home": [
+      -13.5,
+      -106
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": 566,
+     "home": -747
+    },
+    "spreads": {
+     "away": [
+      13.5,
+      102
+     ],
+     "home": [
+      -13.5,
+      -112
+     ]
+    }
+   }
+  },
+  "tip_espn": "2027-01-02T01:30:00+00:00"
+ },
+ "401910240": {
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "commence": "2027-01-02T02:40:00Z",
+  "home": "Utah Jazz",
+  "home_id": "26",
+  "quoted_at": "2027-01-02T00:47:12.218671+00:00",
+  "quotes": {
+   "betmgm": {
+    "h2h": {
+     "away": -325,
+     "home": 270
+    },
+    "spreads": {
+     "away": [
+      -8.5,
+      -108
+     ],
+     "home": [
+      8.5,
+      -110
+     ]
+    }
+   },
+   "draftkings": {
+    "h2h": {
+     "away": -336,
+     "home": 270
+    },
+    "spreads": {
+     "away": [
+      -8.5,
+      -111
+     ],
+     "home": [
+      8.5,
+      -109
+     ]
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "away": -360,
+     "home": 290
+    },
+    "spreads": {
+     "away": [
+      -8.5,
+      -105
+     ],
+     "home": [
+      8.5,
+      -115
+     ]
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "away": -313,
+     "home": 268
+    },
+    "spreads": {
+     "away": [
+      -8.5,
+      -105
+     ],
+     "home": [
+      8.5,
+      -105
+     ]
+    }
+   }
+  },
+  "tip_espn": "2027-01-02T02:30:00+00:00"
+ }
+}
